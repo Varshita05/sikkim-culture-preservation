@@ -1,0 +1,115 @@
+.monasteries-page {
+  text-align: center;
+  padding: 20px;
+  font-family: 'Arial', sans-serif;
+  background-color: #264653;
+  color: #ffc966;
+  min-height: 100vh;
+}
+
+.monasteries-page h1{
+  margin-top: 0px;
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+.search-input {
+  padding: 8px 12px;
+  width: 300px;
+  border-radius: 8px;
+  border: none;
+  margin-bottom: 30px;
+  font-size: 16px;
+}
+
+.cards-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  border: 10px solid transparent;
+}
+
+.card img{
+  width: 100%;
+  height: 50%;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.search-bar{
+    margin: 20px;
+    text-align: center;
+    width: 80%;
+    height: 20px;
+}
+
+.card{
+  background: #fff;
+  color: #000;
+  border-radius: 8px;
+  padding: 10px;
+  width: 250px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+  text-align: center;
+  overflow: visible;
+  word-wrap: break-word;   /* wraps long words */
+  white-space: normal;     /* ensures text can wrap */ 
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+.card h2 {
+  margin-bottom: 10px;
+  font-size: 18px;
+  color: #fff;
+}
+
+.card p {
+  font-size: 14px;
+  color: #000;
+}
+
+footer {
+  margin-top: 40px;
+  font-size: 14px;
+}
+
+.highlight {
+  border: 2px solid #000;
+  padding: 15px;
+  border-radius:10px;
+  height: 150px;
+  display: flex;
+  align-items: center;
+  background:rgba(255, 255, 255, 0.5);
+  box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+  margin: 10px;
+}
+
+.mini img:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+.mini{
+  width: 10%;
+  height: 100%;
+}
+.mini img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 8px;
+}
+.highlight h2{
+  color: #000;
+  margin-bottom: 10px;
+  margin-right:50px;
+}

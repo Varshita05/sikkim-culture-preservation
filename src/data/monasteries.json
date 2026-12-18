@@ -1,0 +1,410 @@
+[
+  {
+    "id": 1,
+    "name": "Rumtek Monastery",
+    "area": "Gangtok",
+    "view": "https://maps.app.goo.gl/GP35M9qC4F6kKvrQ6?g_st=ac",
+    "image": "/images/Rumtek_Monastery.jpeg",
+    "description": "Rumtek Monastery also called the Dharma Chakra Centre, is a gompa located in the Indian state of Sikkim near the capital Gangtok. It is the largest monastery in Sikkim and one of the most significant seats of the Kagyu school of Tibetan Buddhism. The monastery was built in the 1960s by the 16th Karmapa, Rangjung Rigpe Dorje, to serve as a replica of the original Rumtek monastery in Tibet, which was destroyed during the Chinese invasion. The monastery complex includes a large prayer hall, several smaller chapels, and living quarters for monks. It is known for its vibrant festivals, intricate murals, and traditional Tibetan architecture. Rumtek Monastery is an important pilgrimage site for Buddhists and attracts visitors from around the world who come to experience its spiritual ambiance and cultural heritage.",
+    "shortdescription": "Rumtek Monastery also called the Dharma Chakra Centre, is a gompa located in the Indian state of Sikkim near the capital Gangtok. ",
+    "events":[
+      {
+        "name":"Kagyed Festival",
+        "month":"December",
+        "image":"",
+        "shortdescription":"The Kagyed Festival is a significant religious event celebrated at the Rumtek Monastery in Sikkim, India. The festival usually takes place in December and is dedicated to the Kagyu school of Tibetan Buddhism.",
+        "description":"The Kagyed Festival is a significant religious event celebrated at the Rumtek Monastery in Sikkim, India. The festival usually takes place in December and is dedicated to the Kagyu school of Tibetan Buddhism. The Kagyed Festival is marked by various religious rituals, prayers, and traditional dances performed by monks and local communities. One of the highlights of the festival is the Cham dance, a sacred ritual dance that depicts various deities, animals, and mythological figures. The dance is believed to have spiritual significance, as it is performed to ward off evil spirits, bring blessings, and promote peace and harmony. During the festival, devotees and tourists gather to witness the mesmerizing performances, which are accompanied by traditional music played on drums and cymbals. The Kagyed Festival is an important cultural event that showcases the rich heritage of Sikkim and provides a unique insight into the spiritual practices of Tibetan Buddhism."
+      },
+      {
+        "name":"Losar Festival",
+        "month":"February/March",
+        "image":"",
+        "shortdescription":" Lingdum Monastery, also known as Ranka Lingdum, is a Buddhist monastery of the Kagyu sect of Tibetan Buddhism located in East Sikkim, India. It is situated near the town of Ranka, approximately 20 kilometers from Gangtok, the capital of Sikkim.",
+        "description":"Losar is the Tibetan New Year festival celebrated by the Buddhist communities in Sikkim, India. It usually falls in February or March, depending on the lunar calendar. The festival marks the beginning of a new year and is a time for spiritual renewal, family gatherings, and cultural festivities. During Losar, people clean their homes, decorate them with colorful prayer flags, and prepare traditional foods. The celebrations include various religious rituals, prayers, and offerings at monasteries, including Rumtek Monastery. Monks perform sacred dances and rituals to invoke blessings for the coming year. The festival also features cultural performances, music, and dance by local communities. Losar is a joyous occasion that brings together families and communities to celebrate their heritage and seek blessings for prosperity and happiness in the new year."
+      },{
+        "name":"Chham Dance Festival",
+        "month":"October/November",
+        "image":"",
+        "shortdescription":"The Chham Dance Festival is a vibrant and colorful event celebrated in various monasteries across Sikkim, including Rumtek Monastery. The festival usually takes place in October or November and is dedicated to the traditional Cham dance, a sacred ritual dance performed by Buddhist monks.",
+        "description":"The Chham Dance Festival is a vibrant and colorful event celebrated in various monasteries across Sikkim, including Rumtek Monastery. The festival usually takes place in October or November and is dedicated to the traditional Cham dance, a sacred ritual dance performed by Buddhist monks. The Cham dance is characterized by elaborate costumes, masks, and intricate choreography that depict various deities, animals, and mythological figures. The dance is believed to have spiritual significance, as it is performed to ward off evil spirits, bring blessings, and promote peace and harmony. During the festival, devotees and tourists gather to witness the mesmerizing performances, which are accompanied by traditional music played on drums and cymbals. The Chham Dance Festival is an important cultural event that showcases the rich heritage of Sikkim and provides a unique insight into the spiritual practices of Tibetan Buddhism."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Permayangtse Monastery",
+    "area": "Gyalshing",
+    "image": "/images/Pemayangtse_Monastery.jpg",
+    "view": "https://www.google.com/maps/embed?pb=!4v1757864775099!6m8!1m7!1sCAoSF0NJSE0wb2dLRUlDQWdJREUzSlhyOXdF!2m2!1d27.30291171978085!2d88.24216202374956!3f82.47789262856236!4f26.744654112725!5f0.7820865974627469",
+    "description": "Pemayangtse Monastery is one of the oldest and most important monasteries in Sikkim, India. It was founded in 1705 by Lama Lhatsun Chempo, a revered Buddhist saint and scholar. The monastery is located in the town of Pemayangtse, near Pelling, in the western part of Sikkim. Pemayangtse Monastery is known for its stunning architecture, intricate murals, and beautiful statues of Buddhist deities. The monastery complex includes several buildings, including a main prayer hall, living quarters for monks, and a library. The monastery is also famous for its annual festivals, such as the Chaam dance festival, which attracts devotees and tourists from all over the world. Pemayangtse Monastery is an important center for Buddhist learning and practice in Sikkim and continues to play a significant role in preserving the region's rich cultural and religious heritage.",
+    "shortdescription": " Planned, designed and founded by Lama Lhatsun Chempo in 1647, it is one of the oldest and premier monasteries of Sikkim, also the most famous in Sikkim.",
+    "events":[
+      {
+        "name":"Chaam Dance Festival",
+        "month":"December/January",
+        "image":"",
+        "shortdescription":" Lingdum Monastery, also known as Ranka Lingdum, is a Buddhist monastery of the Kagyu sect of Tibetan Buddhism located in East Sikkim, India. It is situated near the town of Ranka, approximately 20 kilometers from Gangtok, the capital of Sikkim.",
+        "description":"The Chaam Dance Festival is a vibrant and colorful event celebrated in various monasteries across Sikkim, including Pemayangtse Monastery. The festival usually takes place in December or January and is dedicated to the traditional Cham dance, a sacred ritual dance performed by Buddhist monks. The Cham dance is characterized by elaborate costumes, masks, and intricate choreography that depict various deities, animals, and mythological figures. The dance is believed to have spiritual significance, as it is performed to ward off evil spirits, bring blessings, and promote peace and harmony. During the festival, devotees and tourists gather to witness the mesmerizing performances, which are accompanied by traditional music played on drums and cymbals. The Chaam Dance Festival is an important cultural event that showcases the rich heritage of Sikkim and provides a unique insight into the spiritual practices of Tibetan Buddhism."
+      },{
+        "name":"Losar Festival",
+        "month":"February/March",
+        "image":"",
+        "shortdescription":" Lingdum Monastery, also known as Ranka Lingdum, is a Buddhist monastery of the Kagyu sect of Tibetan Buddhism located in East Sikkim, India. It is situated near the town of Ranka, approximately 20 kilometers from Gangtok, the capital of Sikkim.",
+        "description":"Losar is the Tibetan New Year festival celebrated by the Buddhist communities in Sikkim, India. It usually falls in February or March, depending on the lunar calendar. The festival marks the beginning of a new year and is a time for spiritual renewal, family gatherings, and cultural festivities. During Losar, people clean their homes, decorate them with colorful prayer flags, and prepare traditional foods. The celebrations include various religious rituals, prayers, and offerings at monasteries, including Pemayangtse Monastery. Monks perform sacred dances and rituals to invoke blessings for the coming year. The festival also features cultural performances, music, and dance by local communities. Losar is a joyous occasion that brings together families and communities to celebrate their heritage and seek blessings for prosperity and happiness in the new year."
+      },{
+        "name":"Chham Dance Festival",
+        "month":"October/November",
+        "image":"",
+        "shortdescription":" Lingdum Monastery, also known as Ranka Lingdum, is a Buddhist monastery of the Kagyu sect of Tibetan Buddhism located in East Sikkim, India. It is situated near the town of Ranka, approximately 20 kilometers from Gangtok, the capital of Sikkim.",
+        "description":"The Chham Dance Festival is a vibrant and colorful event celebrated in various monasteries across Sikkim, including Rumtek Monastery. The festival usually takes place in October or November and is dedicated to the traditional Cham dance, a sacred ritual dance performed by Buddhist monks. The Cham dance is characterized by elaborate costumes, masks, and intricate choreography that depict various deities, animals, and mythological figures. The dance is believed to have spiritual significance, as it is performed to ward off evil spirits, bring blessings, and promote peace and harmony. During the festival, devotees and tourists gather to witness the mesmerizing performances, which are accompanied by traditional music played on drums and cymbals. The Chham Dance Festival is an important cultural event that showcases the rich heritage of Sikkim and provides a unique insight into the spiritual practices of Tibetan Buddhism."
+      }
+    ]
+  
+  },
+  {
+    "id": 3,
+    "name": "Ralang Monastery",
+    "area": "Kagyu",
+    "view":"https://www.google.com/maps/embed?pb=!4v1757864614709!6m8!1m7!1sCAoSF0NJSE0wb2dLRUlDQWdJQzR1cGlsdVFF!2m2!1d27.32849642917133!2d88.33524783237412!3f278.18613854498227!4f20.625324421703453!5f0.4000000000000002",
+    "description": "Ralong Monastery, also known as Ralong Palchen Choling Monastery, is a Buddhist monastery located in the southern part of Sikkim, India. It was founded in 1995 by the 12th Gyalwang Drukpa, a prominent spiritual leader of the Drukpa Kagyu lineage of Tibetan Buddhism. The monastery is situated in the picturesque town of Ravangla, surrounded by lush green hills and scenic landscapes. Ralang Monastery is known for its beautiful architecture, vibrant murals, and serene atmosphere. The monastery complex includes a main prayer hall, living quarters for monks, and a meditation center. It is also home to a large statue of Guru Rinpoche (Padmasambhava), the revered Buddhist master who is credited with bringing Buddhism to Tibet. Ralang Monastery serves as an important center for Buddhist teachings and practices in Sikkim and attracts devotees and tourists from around the world.",
+    "image": "/images/Ralong_Monastery.jpg",
+    "shortdescription": "Ralong Palchen Choling is a Buddhist monastery of the Kagyu sect of Tibetan Buddhism in southern Sikkim, northeastern India. It is located six kilometres from Ravangla.",
+    "events":[
+      {
+        "name":"Chaam Dance Festival",
+        "month":"December/January",
+        "image":"",
+        "description":"The Chaam Dance Festival is a vibrant and colorful event celebrated in various monasteries across Sikkim, including Pemayangtse Monastery. The festival usually takes place in December or January and is dedicated to the traditional Cham dance, a sacred ritual dance performed by Buddhist monks. The Cham dance is characterized by elaborate costumes, masks, and intricate choreography that depict various deities, animals, and mythological figures. The dance is believed to have spiritual significance, as it is performed to ward off evil spirits, bring blessings, and promote peace and harmony. During the festival, devotees and tourists gather to witness the mesmerizing performances, which are accompanied by traditional music played on drums and cymbals. The Chaam Dance Festival is an important cultural event that showcases the rich heritage of Sikkim and provides a unique insight into the spiritual practices of Tibetan Buddhism."
+      },{
+        "name":"Losar Festival",
+        "month":"February/March",
+        "image":"",
+        "description":"Losar is the Tibetan New Year festival celebrated by the Buddhist communities in Sikkim, India. It usually falls in February or March, depending on the lunar calendar. The festival marks the beginning of a new year and is a time for spiritual renewal, family gatherings, and cultural festivities. During Losar, people clean their homes, decorate them with colorful prayer flags, and prepare traditional foods. The celebrations include various religious rituals, prayers, and offerings at monasteries, including Pemayangtse Monastery. Monks perform sacred dances and rituals to invoke blessings for the coming year. The festival also features cultural performances, music, and dance by local communities. Losar is a joyous occasion that brings together families and communities to celebrate their heritage and seek blessings for prosperity and happiness in the new year."
+      },{
+        "name":"Chham Dance Festival",
+        "month":"October/November",
+        "image":"",
+        "description":"The Chham Dance Festival is a vibrant and colorful event celebrated in various monasteries across Sikkim, including Rumtek Monastery. The festival usually takes place in October or November and is dedicated to the traditional Cham dance, a sacred ritual dance performed by Buddhist monks. The Cham dance is characterized by elaborate costumes, masks, and intricate choreography that depict various deities, animals, and mythological figures. The dance is believed to have spiritual significance, as it is performed to ward off evil spirits, bring blessings, and promote peace and harmony. During the festival, devotees and tourists gather to witness the mesmerizing performances, which are accompanied by traditional music played on drums and cymbals. The Chham Dance Festival is an important cultural event that showcases the rich heritage of Sikkim and provides a unique insight into the spiritual practices of Tibetan Buddhism."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Phodong Monastery",
+    "area": "Gangtok",
+    "view":"https://www.google.com/maps/place/Phodong+Monastery/@27.4711111,88.6166667,3a,75y,90t/data=!3m8!1e1!3m6!1sAF1QipM0bX4JHk8nXo5uYz4cZ5g6v3F2bXWcJgkJzqU4h!2e10!3e12!6shttps:%2F%2Flh5.googleusercontent.com%2Fp%2FAF1QipM0bX4JHk8nXo5uYz4cZ5g6v3F2bXWcJgkJzqU4h%3Dw203-h152-k-no!7i4032!8i3024!4m7!3m6!1s0x39e6a8d1f4f6d7d:0x9fba5d1c8e3a3b0!8m2!3d27.4711111!4d88.6166667!10e5!16zL20vMDN3ejQ?entry=ttu&g_ep=EgoyMDI1MDkxMC4wIKXMDSoASAFQAw%3D%3D",
+    "description": "Phodong Monastery is a Buddhist monastery located in the northern part of Sikkim, India. It was founded in the early 18th century by Chogyal Gyurmed Namgyal, the third ruler of Sikkim. The monastery is situated in the town of Phodong, which is known for its scenic beauty and tranquil surroundings. Phodong Monastery is affiliated with the Kagyupa sect of Tibetan Buddhism and is known for its beautiful architecture, intricate murals, and vibrant festivals. The monastery complex includes a main prayer hall, living quarters for monks, and a library. It is also home to several important relics and artifacts related to Buddhism. Phodong Monastery serves as an important center for Buddhist teachings and practices in Sikkim and attracts devotees and tourists from around the world.",
+    "image": "/images/Phodong_Monastery.jpg",
+    "shortdescription": "Phodong Monastery is a Buddhist monastery in Sikkim, India. It is located 28 kilometres from Gangtok. It was built in the early 18th century but an older monastery had pre-existed the current one.",
+    "events":[
+      {
+        "name":"Chaam Dance Festival",
+        "month":"December/January",
+        "image":"",
+        "description":"The Chaam Dance Festival is a vibrant and colorful event celebrated in various monasteries across Sikkim, including Pemayangtse Monastery. The festival usually takes place in December or January and is dedicated to the traditional Cham dance, a sacred ritual dance performed by Buddhist monks. The Cham dance is characterized by elaborate costumes, masks, and intricate choreography that depict various deities, animals, and mythological figures. The dance is believed to have spiritual significance, as it is performed to ward off evil spirits, bring blessings, and promote peace and harmony. During the festival, devotees and tourists gather to witness the mesmerizing performances, which are accompanied by traditional music played on drums and cymbals. The Chaam Dance Festival is an important cultural event that showcases the rich heritage of Sikkim and provides a unique insight into the spiritual practices of Tibetan Buddhism."
+      },{
+        "name":"Losar Festival",
+        "month":"February/March",
+        "image":"",
+        "description":"Losar is the Tibetan New Year festival celebrated by the Buddhist communities in Sikkim, India. It usually falls in February or March, depending on the lunar calendar. The festival marks the beginning of a new year and is a time for spiritual renewal, family gatherings, and cultural festivities. During Losar, people clean their homes, decorate them with colorful prayer flags, and prepare traditional foods. The celebrations include various religious rituals, prayers, and offerings at monasteries, including Pemayangtse Monastery. Monks perform sacred dances and rituals to invoke blessings for the coming year. The festival also features cultural performances, music, and dance by local communities. Losar is a joyous occasion that brings together families and communities to celebrate their heritage and seek blessings for prosperity and happiness in the new year."
+      },{
+        "name":"Chham Dance Festival",
+        "month":"October/November",
+        "image":"",
+        "description":"The Chham Dance Festival is a vibrant and colorful event celebrated in various monasteries across Sikkim, including Rumtek Monastery. The festival usually takes place in October or November and is dedicated to the traditional Cham dance, a sacred ritual dance performed by Buddhist monks. The Cham dance is characterized by elaborate costumes, masks, and intricate choreography that depict various deities, animals, and mythological figures. The dance is believed to have spiritual significance, as it is performed to ward off evil spirits, bring blessings, and promote peace and harmony. During the festival, devotees and tourists gather to witness the mesmerizing performances, which are accompanied by traditional music played on drums and cymbals. The Chham Dance Festival is an important cultural event that showcases the rich heritage of Sikkim and provides a unique insight into the spiritual practices of Tibetan Buddhism."
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Tashiding Monastery",
+    "area": "West Sikkim",
+    "view":"https://www.google.com/maps/place/Tashiding+Monastery/@27.2333333,88.2833333,3a,75y,90t/data=!3m8!1e1!3m6!1sAF1QipM0bX4JHk8nXo5uYz4cZ5g6v3F2bXWcJgkJzqU4h!2e10!3e12!6shttps:%2F%2Flh5.googleusercontent.com%2Fp%2FAF1QipM0bX4JHk8nXo5uYz4cZ5g6v3F2bXWcJgkJzqU4h%3Dw203-h152-k-no!7i4032!8i3024!4m7!3m6!1s0x39e6a8d1f4f6d7d:0x9fba5d1c8e3a3b0!8m2!3d27.2333333!4d88.2833333!10e5!16zL20vMDN3ejQ?entry=ttu&g_ep=EgoyMDI1MDkxMC4wIKXMDSoASAFQAw%3D%3D",
+    "description": "Tashiding Monastery is a Buddhist monastery of the Nyingma sect of Tibetan Buddhism in western Sikkim, northeastern India. It is located on top of a hill in the town of Tashiding, which is situated about 40 kilometers from the state capital, Gangtok. The monastery was founded in the 17th century by Lama Lhatsun Chempo, a revered Buddhist saint and scholar. Tashiding Monastery is known for its beautiful architecture, intricate murals, and serene atmosphere. The monastery complex includes a main prayer hall, living quarters for monks, and a meditation center. It is also home to several important relics and artifacts related to Buddhism. Tashiding Monastery serves as an important center for Buddhist teachings and practices in Sikkim and attracts devotees and tourists from around the world.",
+    "image": "/images/Tashiding_Monastery.jpg",
+    "shortdescription": "Tashiding Monastery is a Buddhist monastery of the Nyingma sect of Tibetan Buddhism in western Sikkim, northeastern India. It is located on top of a hill in the town of Tashiding.",
+    "events":[
+      {
+        "name":"Tashiding Bumchu Festival",
+        "month":"February",
+        "image":"",
+        "description":"The Tashiding Bumchu Festival is a significant religious event celebrated at the Tashiding Monastery in Sikkim, India. The festival usually takes place in February and is dedicated to the sacred water contained in a special vase called 'Bumchu'. According to legend, the vase was blessed by Guru Rinpoche (Padmasambhava) and is believed to possess miraculous powers. During the festival, the vase is opened, and the water is distributed among devotees who believe that it brings blessings, good fortune, and spiritual purification. The festival also includes various religious rituals, prayers, and traditional dances performed by monks and local communities. The Tashiding Bumchu Festival attracts a large number of pilgrims and tourists from around the world who come to witness the vibrant celebrations and experience the spiritual ambiance of the monastery."
+      },{
+        "name":"Losar Festival",
+        "month":"February/March",
+        "image":"",
+        "description":"Losar is the Tibetan New Year festival celebrated by the Buddhist communities in Sikkim, India. It usually falls in February or March, depending on the lunar calendar. The festival marks the beginning of a new year and is a time for spiritual renewal, family gatherings, and cultural festivities. During Losar, people clean their homes, decorate them with colorful prayer flags, and prepare traditional foods. The celebrations include various religious rituals, prayers, and offerings at monasteries, including Tashiding Monastery. Monks perform sacred dances and rituals to invoke blessings for the coming year. The festival also features cultural performances, music, and dance by local communities. Losar is a joyous occasion that brings together families and communities to celebrate their heritage and seek blessings for prosperity and happiness in the new year."
+      },{
+        "name":"Chham Dance Festival",
+        "month":"October/November",
+        "image":"",
+        "description":"The Chham Dance Festival is a vibrant and colorful event celebrated in various monasteries across Sikkim, including Tashiding Monastery. The festival usually takes place in October or November and is dedicated to the traditional Cham dance, a sacred ritual dance performed by Buddhist monks. The Cham dance is characterized by elaborate costumes, masks, and intricate choreography that depict various deities, animals, and mythological figures. The dance is believed to have spiritual significance, as it is performed to ward off evil spirits, bring blessings, and promote peace and harmony. During the festival, devotees and tourists gather to witness the mesmerizing performances, which are accompanied by traditional music played on drums and cymbals. The Chham Dance Festival is an important cultural event that showcases the rich heritage of Sikkim and provides a unique insight into the spiritual practices of Tibetan Buddhism."
+      }
+    ]
+  },
+  {
+    "id" : 6,
+    "name": "Enchey Monastery",
+    "description": "Enchey Monastery is a Buddhist monastery of the Nyingma sect of Tibetan Buddhism in Gangtok, the capital of Sikkim, northeastern India. It is located on a hillock 3 km from the main town. The monastery was founded in 1909 by Lama Druptab Karpo, a revered Buddhist saint and scholar. Enchey Monastery is known for its beautiful architecture, intricate murals, and vibrant festivals. The monastery complex includes a main prayer hall, living quarters for monks, and a meditation center. It is also home to several important relics and artifacts related to Buddhism. Enchey Monastery serves as an important center for Buddhist teachings and practices in Sikkim and attracts devotees and tourists from around the world.",
+    "image": "/images/Enchey_Monastery.jpg",
+    "view":"https://www.google.com/maps/embed?pb=!4v1757864344364!6m8!1m7!1sCAoSF0NJSE0wb2dLRUlDQWdJQ0pzTXEzOWdF!2m2!1d27.33593677395685!2d88.61916587167339!3f49.52049305646338!4f4.142076566858975!5f0.7820865974627469",
+    "shortdescription": "Enchey Monastery is a Buddhist monastery of the Nyingma sect of Tibetan Buddhism in Gangtok, the capital of Sikkim, northeastern India. It is located on a hillock 3 km from the main town.",
+    "events":[
+      {
+        "name":"Chaam Dance Festival",
+        "month":"December/January",
+        "image":"",
+        "description":"The Chaam Dance Festival is a vibrant and colorful event celebrated in various monasteries across Sikkim, including Pemayangtse Monastery. The festival usually takes place in December or January and is dedicated to the traditional Cham dance, a sacred ritual dance performed by Buddhist monks. The Cham dance is characterized by elaborate costumes, masks, and intricate choreography that depict various deities, animals, and mythological figures. The dance is believed to have spiritual significance, as it is performed to ward off evil spirits, bring blessings, and promote peace and harmony. During the festival, devotees and tourists gather to witness the mesmerizing performances, which are accompanied by traditional music played on drums and cymbals. The Chaam Dance Festival is an important cultural event that showcases the rich heritage of Sikkim and provides a unique insight into the spiritual practices of Tibetan Buddhism."
+      },{
+        "name":"Losar Festival",
+        "month":"February/March",
+        "image":"",
+        "description":"Losar is the Tibetan New Year festival celebrated by the Buddhist communities in Sikkim, India. It usually falls in February or March, depending on the lunar calendar. The festival marks the beginning of a new year and is a time for spiritual renewal, family gatherings, and cultural festivities. During Losar, people clean their homes, decorate them with colorful prayer flags, and prepare traditional foods. The celebrations include various religious rituals, prayers, and offerings at monasteries, including Pemayangtse Monastery. Monks perform sacred dances and rituals to invoke blessings for the coming year. The festival also features cultural performances, music, and dance by local communities. Losar is a joyous occasion that brings together families and communities to celebrate their heritage and seek blessings for prosperity and happiness in the new year."
+      },{
+        "name":"Chham Dance Festival",
+        "month":"October/November",
+        "image":"",
+        "description":"The Chham Dance Festival is a vibrant and colorful event celebrated in various monasteries across Sikkim, including Rumtek Monastery. The festival usually takes place in October or November and is dedicated to the traditional Cham dance, a sacred ritual dance performed by Buddhist monks. The Cham dance is characterized by elaborate costumes, masks, and intricate choreography that depict various deities, animals, and mythological figures. The dance is believed to have spiritual significance, as it is performed to ward off evil spirits, bring blessings, and promote peace and harmony. During the festival, devotees and tourists gather to witness the mesmerizing performances, which are accompanied by traditional music played on drums and cymbals. The Chham Dance Festival is an important cultural event that showcases the rich heritage of Sikkim and provides a unique insight into the spiritual practices of Tibetan Buddhism."
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Dubdi Monastery",
+    "area": "Yuksom",
+    "view":"https://www.google.com/maps/embed?pb=!4v1757863454754!6m8!1m7!1sCAoSFkNJSE0wb2dLRUlDQWdJQ0VfNWJDZlE.!2m2!1d27.36641022759916!2d88.22990891649984!3f28.580005148046588!4f11.539264925136067!5f0.7820865974627469",
+    "description": "Dubdi Monastery, also known as Yuksom Monastery, is a Buddhist monastery of the Nyingma sect of Tibetan Buddhism in Yuksom, West Sikkim district, northeastern India. It was established in 1701 and is the oldest monastery in Sikkim. The monastery was founded by Lama Lhatsun Chempo, a revered Buddhist saint and scholar who played a significant role in the establishment of Buddhism in Sikkim. Dubdi Monastery is known for its beautiful architecture, intricate murals, and serene atmosphere. The monastery complex includes a main prayer hall, living quarters for monks, and a meditation center. It is also home to several important relics and artifacts related to Buddhism. Dubdi Monastery serves as an important center for Buddhist teachings and practices in Sikkim and attracts devotees and tourists from around the world.",
+    "image": "/images/Dubdi_Monastery.jpg",
+    "shortdescription": "Dubdi Monastery, also known as Yuksom Monastery, is a Buddhist monastery of the Nyingma sect of Tibetan Buddhism in Yuksom, West Sikkim district, northeastern India. It was established in 1701 and is the oldest monastery in Sikkim.",
+    "events":[
+      {
+        "name":"Chaam Dance Festival",
+        "month":"December/January",
+        "image":"",
+        "description":"The Chaam Dance Festival is a vibrant and colorful event celebrated in various monasteries across Sikkim, including Pemayangtse Monastery. The festival usually takes place in December or January and is dedicated to the traditional Cham dance, a sacred ritual dance performed by Buddhist monks. The Cham dance is characterized by elaborate costumes, masks, and intricate choreography that depict various deities, animals, and mythological figures. The dance is believed to have spiritual significance, as it is performed to ward off evil spirits, bring blessings, and promote peace and harmony. During the festival, devotees and tourists gather to witness the mesmerizing performances, which are accompanied by traditional music played on drums and cymbals. The Chaam Dance Festival is an important cultural event that showcases the rich heritage of Sikkim and provides a unique insight into the spiritual practices of Tibetan Buddhism."
+      },{
+        "name":"Losar Festival",
+        "month":"February/March",
+        "image":"",
+        "description":"Losar is the Tibetan New Year festival celebrated by the Buddhist communities in Sikkim, India. It usually falls in February or March, depending on the lunar calendar. The festival marks the beginning of a new year and is a time for spiritual renewal, family gatherings, and cultural festivities. During Losar, people clean their homes, decorate them with colorful prayer flags, and prepare traditional foods. The celebrations include various religious rituals, prayers, and offerings at monasteries, including Pemayangtse Monastery. Monks perform sacred dances and rituals to invoke blessings for the coming year. The festival also features cultural performances, music, and dance by local communities. Losar is a joyous occasion that brings together families and communities to celebrate their heritage and seek blessings for prosperity and happiness in the new year."
+      },{
+        "name":"Chham Dance Festival",
+        "month":"October/November",
+        "image":"",
+        "description":"The Chham Dance Festival is a vibrant and colorful event celebrated in various monasteries across Sikkim, including Rumtek Monastery. The festival usually takes place in October or November and is dedicated to the traditional Cham dance, a sacred ritual dance performed by Buddhist monks. The Cham dance is characterized by elaborate costumes, masks, and intricate choreography that depict various deities, animals, and mythological figures. The dance is believed to have spiritual significance, as it is performed to ward off evil spirits, bring blessings, and promote peace and harmony. During the festival, devotees and tourists gather to witness the mesmerizing performances, which are accompanied by traditional music played on drums and cymbals. The Chham Dance Festival is an important cultural event that showcases the rich heritage of Sikkim and provides a unique insight into the spiritual practices of Tibetan Buddhism."
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Sanga Choeling Monastery",
+    "area": "Pelling",
+    "view":"https://www.google.com/maps/place/Sanga+Choling+Monastery/@27.2927773,88.2027777,3a,75y,90t/data=!3m8!1e1!3m6!1sAF1QipO4bX2n5b0k7cXyK9rYfX9J2b8mXWcJgkJzqU4h!2e10!3e12!6shttps:%2F%2Flh5.googleusercontent.com%2Fp%2FAF1QipO4bX2n5b0k7cXyK9rYfX9J2b8mXWcJgkJzqU4h%3Dw203-h152-k-no!7i4032!8i3024!4m7!3m6!1s0x39e6a5d70f4f6d7d:0x9fba5d1c8e3a3b0!8m2!3d27.2927773!4d88.2027777!10e5!16zL20vMDN3ejQ?entry=ttu&g_ep=EgoyMDI1MDkxMC4wIKXMDSoASAFQAw%3D%3D",
+    "description": "Sanga Choeling Monastery is a Buddhist monastery of the Nyingma sect of Tibetan Buddhism in West Sikkim district, northeastern India. It is located on a hill above Pelling and overlooking the Rabdentse ruins. The monastery was founded in 1697 by Lama Lhatsun Chempo, a revered Buddhist saint and scholar who played a significant role in the establishment of Buddhism in Sikkim. Sanga Choeling Monastery is known for its beautiful architecture, intricate murals, and serene atmosphere. The monastery complex includes a main prayer hall, living quarters for monks, and a meditation center. It is also home to several important relics and artifacts related to Buddhism. Sanga Choeling Monastery serves as an important center for Buddhist teachings and practices in Sikkim and attracts devotees and tourists from around the world.",
+    "image": "/images/Sanga_Choling_Monastery.jpg",
+    "shortdescription": "Sanga Choeling Monastery is a Buddhist monastery of the Nyingma sect of Tibetan Buddhism in West Sikkim district, northeastern India. It is located on a hill above Pelling and overlooking the Rabdentse ruins.",
+    "events":[
+      {
+        "name":"Chaam Dance Festival",
+        "month":"December/January",
+        "image":"",
+        "description":"The Chaam Dance Festival is a vibrant and colorful event celebrated in various monasteries across Sikkim, including Pemayangtse Monastery. The festival usually takes place in December or January and is dedicated to the traditional Cham dance, a sacred ritual dance performed by Buddhist monks. The Cham dance is characterized by elaborate costumes, masks, and intricate choreography that depict various deities, animals, and mythological figures. The dance is believed to have spiritual significance, as it is performed to ward off evil spirits, bring blessings, and promote peace and harmony. During the festival, devotees and tourists gather to witness the mesmerizing performances, which are accompanied by traditional music played on drums and cymbals. The Chaam Dance Festival is an important cultural event that showcases the rich heritage of Sikkim and provides a unique insight into the spiritual practices of Tibetan Buddhism."
+      },{
+        "name":"Losar Festival",
+        "month":"February/March",
+        "image":"",
+        "description":"Losar is the Tibetan New Year festival celebrated by the Buddhist communities in Sikkim, India. It usually falls in February or March, depending on the lunar calendar. The festival marks the beginning of a new year and is a time for spiritual renewal, family gatherings, and cultural festivities. During Losar, people clean their homes, decorate them with colorful prayer flags, and prepare traditional foods. The celebrations include various religious rituals, prayers, and offerings at monasteries, including Pemayangtse Monastery. Monks perform sacred dances and rituals to invoke blessings for the coming year. The festival also features cultural performances, music, and dance by local communities. Losar is a joyous occasion that brings together families and communities to celebrate their heritage and seek blessings for prosperity and happiness in the new year."
+      },{
+        "name":"Chham Dance Festival",
+        "month":"October/November",
+        "image":"",
+        "description":"The Chham Dance Festival is a vibrant and colorful event celebrated in various monasteries across Sikkim, including Rumtek Monastery. The festival usually takes place in October or November and is dedicated to the traditional Cham dance, a sacred ritual dance performed by Buddhist monks. The Cham dance is characterized by elaborate costumes, masks, and intricate choreography that depict various deities, animals, and mythological figures. The dance is believed to have spiritual significance, as it is performed to ward off evil spirits, bring blessings, and promote peace and harmony. During the festival, devotees and tourists gather to witness the mesmerizing performances, which are accompanied by traditional music played on drums and cymbals. The Chham Dance Festival is an important cultural event that showcases the rich heritage of Sikkim and provides a unique insight into the spiritual practices of Tibetan Buddhism."
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Zang Dhok Palri Monastery",
+    "area": "Gangtok",
+    "view":"https://www.google.com/maps/place/Dubdi+Monastery/@27.3155556,88.2316667,3a,75y,90t/data=!3m8!1e1!3m6!1sAF1QipM0bX4JHk8nXo5uYz4cZ5g6v3F2bXWcJgkJzqU4h!2e10!3e12!6shttps:%2F%2Flh5.googleusercontent.com%2Fp%2FAF1QipM0bX4JHk8nXo5uYz4cZ5g6v3F2bXWcJgkJzqU4h%3Dw203-h152-k-no!7i4032!8i3024!4m7!3m6!1s0x39e6a8d1f4f6d7d:0x9fba5d1c8e3a3b0!8m2!3d27.3155556!4d88.2316667!10e5!16zL20vMDN3ejQ?entry=ttu&g_ep=EgoyMDI1MDkxMC4wIKXMDSoASAFQAw%3D%3D",
+    "description": "Zang Dhok Palri Phodang, also known as the Durpin Monastery, is a Buddhist monastery of the Gelug sect of Tibetan Buddhism in Gangtok, the capital of Sikkim, northeastern India. It is located on the top of Durpin Hill, one of the two hills of Gangtok. The monastery was consecrated in 1995 by the 14th Dalai Lama and is known for its beautiful architecture, intricate murals, and serene atmosphere. The monastery complex includes a main prayer hall, living quarters for monks, and a meditation center. It is also home to several important relics and artifacts related to Buddhism, including a rare collection of scriptures and texts. Zang Dhok Palri Monastery serves as an important center for Buddhist teachings and practices in Sikkim and attracts devotees and tourists from around the world.",
+    "image": "/images/Zang_Dhok_Palri_Monastery.jpg",
+    "shortdescription": "Zang Dhok Palri Phodang, also known as the Durpin Monastery, is a Buddhist monastery of the Gelug sect of Tibetan Buddhism in Gangtok, the capital of Sikkim, northeastern India. It is located on the top of Durpin Hill, one of the two hills of Gangtok.",
+    "events":[
+      {
+        "name":"Chaam Dance Festival",
+        "month":"December/January",
+        "image":"",
+        "description":"The Chaam Dance Festival is a vibrant and colorful event celebrated in various monasteries across Sikkim, including Pemayangtse Monastery. The festival usually takes place in December or January and is dedicated to the traditional Cham dance, a sacred ritual dance performed by Buddhist monks. The Cham dance is characterized by elaborate costumes, masks, and intricate choreography that depict various deities, animals, and mythological figures. The dance is believed to have spiritual significance, as it is performed to ward off evil spirits, bring blessings, and promote peace and harmony. During the festival, devotees and tourists gather to witness the mesmerizing performances, which are accompanied by traditional music played on drums and cymbals. The Chaam Dance Festival is an important cultural event that showcases the rich heritage of Sikkim and provides a unique insight into the spiritual practices of Tibetan Buddhism."
+      },{
+        "name":"Losar Festival",
+        "month":"February/March",
+        "image":"",
+        "description":"Losar is the Tibetan New Year festival celebrated by the Buddhist communities in Sikkim, India. It usually falls in February or March, depending on the lunar calendar. The festival marks the beginning of a new year and is a time for spiritual renewal, family gatherings, and cultural festivities. During Losar, people clean their homes, decorate them with colorful prayer flags, and prepare traditional foods. The celebrations include various religious rituals, prayers, and offerings at monasteries, including Pemayangtse Monastery. Monks perform sacred dances and rituals to invoke blessings for the coming year. The festival also features cultural performances, music, and dance by local communities. Losar is a joyous occasion that brings together families and communities to celebrate their heritage and seek blessings for prosperity and happiness in the new year."
+      },{
+        "name":"Chham Dance Festival",
+        "month":"October/November",
+        "image":"",
+        "description":"The Chham Dance Festival is a vibrant and colorful event celebrated in various monasteries across Sikkim, including Rumtek Monastery. The festival usually takes place in October or November and is dedicated to the traditional Cham dance, a sacred ritual dance performed by Buddhist monks. The Cham dance is characterized by elaborate costumes, masks, and intricate choreography that depict various deities, animals, and mythological figures. The dance is believed to have spiritual significance, as it is performed to ward off evil spirits, bring blessings, and promote peace and harmony. During the festival, devotees and tourists gather to witness the mesmerizing performances, which are accompanied by traditional music played on drums and cymbals. The Chham Dance Festival is an important cultural event that showcases the rich heritage of Sikkim and provides a unique insight into the spiritual practices of Tibetan Buddhism."
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Phensang Monastery",
+    "area": "North Sikkim",
+    "view":"https://www.google.com/maps/place/Phensang+Monastery/@27.625,88.6166667,3a,75y,90t/data=!3m8!1e1!3m6!1sAF1QipM0bX4JHk8nXo5uYz4cZ5g6v3F2bXWcJgkJzqU4h!2e10!3e12!6shttps:%2F%2Flh5.googleusercontent.com%2Fp%2FAF1QipM0bX4JHk8nXo5uYz4cZ5g6v3F2bXWcJgkJzqU4h%3Dw203-h152-k-no!7i4032!8i3024!4m7!3m6!1s0x39e6a8d1f4f6d7d:0x9fba5d1c8e3a3b0!8m2!3d27.625!4d88.6166667!10e5!16zL20vMDN3ejQ?entry=ttu&g_ep=EgoyMDI1MDkxMC4wIKXMDSoASAFQAw%3D%3D",
+    "description": "Phensang Monastery is a Buddhist monastery of the Nyingma sect of Tibetan Buddhism in North Sikkim district, northeastern India. It is located 25 kilometres from Gangtok. The monastery was founded in the early 18th century and is known for its beautiful architecture, intricate murals, and serene atmosphere. The monastery complex includes a main prayer hall, living quarters for monks, and a meditation center. It is also home to several important relics and artifacts related to Buddhism. Phensang Monastery serves as an important center for Buddhist teachings and practices in Sikkim and attracts devotees and tourists from around the world.",
+    "image": "/images/Phensang_Monastery.jpg",
+    "shortdescription": "Phensang Monastery is a Buddhist monastery of the Nyingma sect of Tibetan Buddhism in North Sikkim district, northeastern India. It is located 25 kilometres from Gangtok.",
+    "events":[
+      {
+        "name":"Chaam Dance Festival",
+        "month":"December/January",
+        "image":"",
+        "description":"The Chaam Dance Festival is a vibrant and colorful event celebrated in various monasteries across Sikkim, including Pemayangtse Monastery. The festival usually takes place in December or January and is dedicated to the traditional Cham dance, a sacred ritual dance performed by Buddhist monks. The Cham dance is characterized by elaborate costumes, masks, and intricate choreography that depict various deities, animals, and mythological figures. The dance is believed to have spiritual significance, as it is performed to ward off evil spirits, bring blessings, and promote peace and harmony. During the festival, devotees and tourists gather to witness the mesmerizing performances, which are accompanied by traditional music played on drums and cymbals. The Chaam Dance Festival is an important cultural event that showcases the rich heritage of Sikkim and provides a unique insight into the spiritual practices of Tibetan Buddhism."
+      },{
+        "name":"Losar Festival",
+        "month":"February/March",
+        "image":"",
+        "description":"Losar is the Tibetan New Year festival celebrated by the Buddhist communities in Sikkim, India. It usually falls in February or March, depending on the lunar calendar. The festival marks the beginning of a new year and is a time for spiritual renewal, family gatherings, and cultural festivities. During Losar, people clean their homes, decorate them with colorful prayer flags, and prepare traditional foods. The celebrations include various religious rituals, prayers, and offerings at monasteries, including Pemayangtse Monastery. Monks perform sacred dances and rituals to invoke blessings for the coming year. The festival also features cultural performances, music, and dance by local communities. Losar is a joyous occasion that brings together families and communities to celebrate their heritage and seek blessings for prosperity and happiness in the new year."
+      },{
+        "name":"Chham Dance Festival",
+        "month":"October/November",
+        "image":"",
+        "description":"The Chham Dance Festival is a vibrant and colorful event celebrated in various monasteries across Sikkim, including Rumtek Monastery. The festival usually takes place in October or November and is dedicated to the traditional Cham dance, a sacred ritual dance performed by Buddhist monks. The Cham dance is characterized by elaborate costumes, masks, and intricate choreography that depict various deities, animals, and mythological figures. The dance is believed to have spiritual significance, as it is performed to ward off evil spirits, bring blessings, and promote peace and harmony. During the festival, devotees and tourists gather to witness the mesmerizing performances, which are accompanied by traditional music played on drums and cymbals. The Chham Dance Festival is an important cultural event that showcases the rich heritage of Sikkim and provides a unique insight into the spiritual practices of Tibetan Buddhism."
+      }
+    ]
+    },{
+    "id": 11,
+    "name": "Tendong Gumpa",
+    "area": "Namchi",
+    "view":"https://www.google.com/maps/place/Tendong+Gumpa/@27.1511111,88.3466667,3a,75y,90t/data=!3m8!1e1!3m6!1sAF1QipM0bX4JHk8nXo5uYz4cZ5g6v3F2bXWcJgkJzqU4h!2e10!3e12!6shttps:%2F%2Flh5.googleusercontent.com%2Fp%2FAF1QipM0bX4JHk8nXo5uYz4cZ5g6v3F2bXWcJgkJzqU4h%3Dw203-h152-k-no!7i4032!8i3024!4m7!3m6!1s0x39e6a8d1f4f6d7d:0x9fba5d1c8e3a3b0!8m2!3d27.1511111!4d88.3466667!10e5!16zL20vMDN3ejQ?entry=ttu&g_ep=EgoyMDI1MDkxMC4wIKXMDSoASAFQAw%3D%3D",
+    "description": "Tendong Gumpa is a Buddhist monastery of the Nyingma sect of Tibetan Buddhism in South Sikkim district, northeastern India. It is located on the top of Tendong Hill near Namchi. The monastery was founded in the early 20th century and is known for its beautiful architecture, intricate murals, and serene atmosphere. The monastery complex includes a main prayer hall, living quarters for monks, and a meditation center. It is also home to several important relics and artifacts related to Buddhism. Tendong Gumpa serves as an important center for Buddhist teachings and practices in Sikkim and attracts devotees and tourists from around the world.",
+    "image": "/images/Tendong_Gumpa.jpg",
+    "shortdescription": "Tendong Gumpa is a Buddhist monastery of the Nyingma sect of Tibetan Buddhism in South Sikkim district, northeastern India. It is located on the top of Tendong Hill near Namchi.",
+    "events":[
+      {
+        "name":"Chaam Dance Festival",
+        "month":"December/January",
+        "image":"",
+        "description":"The Chaam Dance Festival is a vibrant and colorful event celebrated in various monasteries across Sikkim, including Pemayangtse Monastery. The festival usually takes place in December or January and is dedicated to the traditional Cham dance, a sacred ritual dance performed by Buddhist monks. The Cham dance is characterized by elaborate costumes, masks, and intricate choreography that depict various deities, animals, and mythological figures. The dance is believed to have spiritual significance, as it is performed to ward off evil spirits, bring blessings, and promote peace and harmony. During the festival, devotees and tourists gather to witness the mesmerizing performances, which are accompanied by traditional music played on drums and cymbals. The Chaam Dance Festival is an important cultural event that showcases the rich heritage of Sikkim and provides a unique insight into the spiritual practices of Tibetan Buddhism."
+      },{
+        "name":"Losar Festival",
+        "month":"February/March",
+        "image":"",
+        "description":"Losar is the Tibetan New Year festival celebrated by the Buddhist communities in Sikkim, India. It usually falls in February or March, depending on the lunar calendar. The festival marks the beginning of a new year and is a time for spiritual renewal, family gatherings, and cultural festivities. During Losar, people clean their homes, decorate them with colorful prayer flags, and prepare traditional foods. The celebrations include various religious rituals, prayers, and offerings at monasteries, including Pemayangtse Monastery. Monks perform sacred dances and rituals to invoke blessings for the coming year. The festival also features cultural performances, music, and dance by local communities. Losar is a joyous occasion that brings together families and communities to celebrate their heritage and seek blessings for prosperity and happiness in the new year."
+      },{
+        "name":"Chham Dance Festival",
+        "month":"October/November",
+        "image":"",
+        "description":"The Chham Dance Festival is a vibrant and colorful event celebrated in various monasteries across Sikkim, including Rumtek Monastery. The festival usually takes place in October or November and is dedicated to the traditional Cham dance, a sacred ritual dance performed by Buddhist monks. The Cham dance is characterized by elaborate costumes, masks, and intricate choreography that depict various deities, animals, and mythological figures. The dance is believed to have spiritual significance, as it is performed to ward off evil spirits, bring blessings, and promote peace and harmony. During the festival, devotees and tourists gather to witness the mesmerizing performances, which are accompanied by traditional music played on drums and cymbals. The Chham Dance Festival is an important cultural event that showcases the rich heritage of Sikkim and provides a unique insight into the spiritual practices of Tibetan Buddhism."
+      }
+    ]
+    },{
+    "id": 12,
+    "name": "Sermathang Monastery",
+    "area": "East Sikkim",
+    "view":"https://www.google.com/maps/place/Sermathang+Monastery/@27.255,88.7166667,3a,75y,90t/data=!3m8!1e1!3m6!1sAF1QipM0bX4JHk8nXo5uYz4cZ5g6v3F2bXWcJgkJzqU4h!2e10!3e12!6shttps:%2F%2Flh5.googleusercontent.com%2Fp%2FAF1QipM0bX4JHk8nXo5uYz4cZ5g6v3F2bXWcJgkJzqU4h%3Dw203-h152-k-no!7i4032!8i3024!4m7!3m6!1s0x39e6a8d1f4f6d7d:0x9fba5d1c8e3a3b0!8m2!3d27.255!4d88.7166667!10e5!16zL20vMDN3ejQ?entry=ttu&g_ep=EgoyMDI1MDkxMC4wIKXMDSoASAFQAw%3D%3D",
+    "description":"Sermathang Monastery is a Buddhist monastery of the Nyingma sect of Tibetan Buddhism in East Sikkim district, northeastern India. It is located in the village of Sermathang, north of Gangtok. The monastery was founded in the early 20th century and is known for its beautiful architecture, intricate murals, and serene atmosphere. The monastery complex includes a main prayer hall, living quarters for monks, and a meditation center. It is also home to several important relics and artifacts related to Buddhism. Sermathang Monastery serves as an important center for Buddhist teachings and practices in Sikkim and attracts devotees and tourists from around the world.",
+    "image": "/images/Sermathang_Monastery.jpg",
+    "shortdescription": "Sermathang Monastery is a Buddhist monastery of the Nyingma sect of Tibetan Buddhism in East Sikkim district, northeastern India. It is located in the village of Sermathang, north of Gangtok.",
+    "events":[
+      {
+        "name":"Chaam Dance Festival",
+        "month":"December/January",
+        "image":"",
+        "description":"The Chaam Dance Festival is a vibrant and colorful event celebrated in various monasteries across Sikkim, including Pemayangtse Monastery. The festival usually takes place in December or January and is dedicated to the traditional Cham dance, a sacred ritual dance performed by Buddhist monks. The Cham dance is characterized by elaborate costumes, masks, and intricate choreography that depict various deities, animals, and mythological figures. The dance is believed to have spiritual significance, as it is performed to ward off evil spirits, bring blessings, and promote peace and harmony. During the festival, devotees and tourists gather to witness the mesmerizing performances, which are accompanied by traditional music played on drums and cymbals. The Chaam Dance Festival is an important cultural event that showcases the rich heritage of Sikkim and provides a unique insight into the spiritual practices of Tibetan Buddhism."
+      },{
+        "name":"Losar Festival",
+        "month":"February/March",
+        "image":"",
+        "description":"Losar is the Tibetan New Year festival celebrated by the Buddhist communities in Sikkim, India. It usually falls in February or March, depending on the lunar calendar. The festival marks the beginning of a new year and is a time for spiritual renewal, family gatherings, and cultural festivities. During Losar, people clean their homes, decorate them with colorful prayer flags, and prepare traditional foods. The celebrations include various religious rituals, prayers, and offerings at monasteries, including Pemayangtse Monastery. Monks perform sacred dances and rituals to invoke blessings for the coming year. The festival also features cultural performances, music, and dance by local communities. Losar is a joyous occasion that brings together families and communities to celebrate their heritage and seek blessings for prosperity and happiness in the new year."
+      },{
+        "name":"Chham Dance Festival",
+        "month":"October/November",
+        "image":"",
+        "description":"The Chham Dance Festival is a vibrant and colorful event celebrated in various monasteries across Sikkim, including Rumtek Monastery. The festival usually takes place in October or November and is dedicated to the traditional Cham dance, a sacred ritual dance performed by Buddhist monks. The Cham dance is characterized by elaborate costumes, masks, and intricate choreography that depict various deities, animals, and mythological figures. The dance is believed to have spiritual significance, as it is performed to ward off evil spirits, bring blessings, and promote peace and harmony. During the festival, devotees and tourists gather to witness the mesmerizing performances, which are accompanied by traditional music played on drums and cymbals. The Chham Dance Festival is an important cultural event that showcases the rich heritage of Sikkim and provides a unique insight into the spiritual practices of Tibetan Buddhism."
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Lingdum Monastery",
+    "area": "East Sikkim",
+    "view":"https://www.google.com/maps/embed?pb=!4v1757864525174!6m8!1m7!1sCAoSF0NJSE0wb2dLRUlDQWdJQ011T2JkcmdF!2m2!1d27.33118603686677!2d88.5790941249777!3f14.523030570407052!4f14.607964333650713!5f0.7820865974627469",
+    "description": "Lingdum Monastery, also known as Ranka Lingdum, is a Buddhist monastery of the Kagyu sect of Tibetan Buddhism located in East Sikkim, India. It is situated near the town of Ranka, approximately 20 kilometers from Gangtok, the capital of Sikkim. The monastery was established in the early 1990s by the 17th Karmapa, Ogyen Trinley Dorje, and is known for its stunning architecture, intricate murals, and serene atmosphere. The monastery complex includes a main prayer hall, living quarters for monks, and a meditation center. It is also home to several important relics and artifacts related to Buddhism. Lingdum Monastery serves as an important center for Buddhist teachings and practices in Sikkim and attracts devotees and tourists from around the world.",
+    "image": "/images/Lingdum_Monastery.jpg",
+    "shortdescription":" Lingdum Monastery, also known as Ranka Lingdum, is a Buddhist monastery of the Kagyu sect of Tibetan Buddhism located in East Sikkim, India. It is situated near the town of Ranka, approximately 20 kilometers from Gangtok, the capital of Sikkim.",
+    "events":[
+      {
+        "name":"Chaam Dance Festival",
+        "month":"December/January",
+        "image":"",
+        "description":"The Chaam Dance Festival is a vibrant and colorful event celebrated in various monasteries across Sikkim, including Pemayangtse Monastery. The festival usually takes place in December or January and is dedicated to the traditional Cham dance, a sacred ritual dance performed by Buddhist monks. The Cham dance is characterized by elaborate costumes, masks, and intricate choreography that depict various deities, animals, and mythological figures. The dance is believed to have spiritual significance, as it is performed to ward off evil spirits, bring blessings, and promote peace and harmony. During the festival, devotees and tourists gather to witness the mesmerizing performances, which are accompanied by traditional music played on drums and cymbals. The Chaam Dance Festival is an important cultural event that showcases the rich heritage of Sikkim and provides a unique insight into the spiritual practices of Tibetan Buddhism."
+      },{
+        "name":"Losar Festival",
+        "month":"February/March",
+        "image":"",
+        "description":"Losar is the Tibetan New Year festival celebrated by the Buddhist communities in Sikkim, India. It usually falls in February or March, depending on the lunar calendar. The festival marks the beginning of a new year and is a time for spiritual renewal, family gatherings, and cultural festivities. During Losar, people clean their homes, decorate them with colorful prayer flags, and prepare traditional foods. The celebrations include various religious rituals, prayers, and offerings at monasteries, including Pemayangtse Monastery. Monks perform sacred dances and rituals to invoke blessings for the coming year. The festival also features cultural performances, music, and dance by local communities. Losar is a joyous occasion that brings together families and communities to celebrate their heritage and seek blessings for prosperity and happiness in the new year."
+      },{
+        "name":"Chham Dance Festival",
+        "month":"October/November",
+        "image":"",
+        "description":"The Chham Dance Festival is a vibrant and colorful event celebrated in various monasteries across Sikkim, including Rumtek Monastery. The festival usually takes place in October or November and is dedicated to the traditional Cham dance, a sacred ritual dance performed by Buddhist monks. The Cham dance is characterized by elaborate costumes, masks, and intricate choreography that depict various deities, animals, and mythological figures. The dance is believed to have spiritual significance, as it is performed to ward off evil spirits, bring blessings, and promote peace and harmony. During the festival, devotees and tourists gather to witness the mesmerizing performances, which are accompanied by traditional music played on drums and cymbals. The Chham Dance Festival is an important cultural event that showcases the rich heritage of Sikkim and provides a unique insight into the spiritual practices of Tibetan Buddhism."
+      }
+    ]
+    },{
+    "id":14,
+    "name":"Tsunlakhang Monastery",
+    "area":"Gangtok",
+    "view":"https://www.google.com/maps/embed?pb=!4v1757864693236!6m8!1m7!1sEPQJffAmE8DMLZqJNuBvww!2m2!1d27.32581459802226!2d88.61421032737204!3f74.64285313614062!4f17.704214533818032!5f0.7820865974627469",
+    "description":"Tsunlakhang Monastery is a Buddhist monastery located in Gangtok, the capital of Sikkim, India. It is one of the oldest and most significant monasteries in the region, with a rich history dating back to the 18th century. The monastery is known for its beautiful architecture, intricate murals, and vibrant festivals. The main prayer hall houses several important statues and relics, including a large statue of Guru Rinpoche (Padmasambhava), the revered Buddhist master who is credited with bringing Buddhism to Tibet. Tsunlakhang Monastery serves as an important center for Buddhist teachings and practices in Sikkim and attracts devotees and tourists from around the world.",
+    "image":"/images/Tsunlakhang_Monastery.jpg",
+    "shortdescription":"Tsunlakhang Monastery is a Buddhist monastery located in Gangtok, the capital of Sikkim, India. It is one of the oldest and most significant monasteries in the region, with a rich history dating back to the 18th century.",
+    "events":[
+      {
+        "name":"Chaam Dance Festival",
+        "month":"December/January",
+        "image":"",
+        "description":"The Chaam Dance Festival is a vibrant and colorful event celebrated in various monasteries across Sikkim, including Pemayangtse Monastery. The festival usually takes place in December or January and is dedicated to the traditional Cham dance, a sacred ritual dance performed by Buddhist monks. The Cham dance is characterized by elaborate costumes, masks, and intricate choreography that depict various deities, animals, and mythological figures. The dance is believed to have spiritual significance, as it is performed to ward off evil spirits, bring blessings, and promote peace and harmony. During the festival, devotees and tourists gather to witness the mesmerizing performances, which are accompanied by traditional music played on drums and cymbals. The Chaam Dance Festival is an important cultural event that showcases the rich heritage of Sikkim and provides a unique insight into the spiritual practices of Tibetan Buddhism."
+      },{
+        "name":"Losar Festival",
+        "month":"February/March",
+        "image":"",
+        "description":"Losar is the Tibetan New Year festival celebrated by the Buddhist communities in Sikkim, India. It usually falls in February or March, depending on the lunar calendar. The festival marks the beginning of a new year and is a time for spiritual renewal, family gatherings, and cultural festivities. During Losar, people clean their homes, decorate them with colorful prayer flags, and prepare traditional foods. The celebrations include various religious rituals, prayers, and offerings at monasteries, including Pemayangtse Monastery. Monks perform sacred dances and rituals to invoke blessings for the coming year. The festival also features cultural performances, music, and dance by local communities. Losar is a joyous occasion that brings together families and communities to celebrate their heritage and seek blessings for prosperity and happiness in the new year."
+      },{
+        "name":"Chham Dance Festival",
+        "month":"October/November",
+        "image":"",
+        "description":"The Chham Dance Festival is a vibrant and colorful event celebrated in various monasteries across Sikkim, including Rumtek Monastery. The festival usually takes place in October or November and is dedicated to the traditional Cham dance, a sacred ritual dance performed by Buddhist monks. The Cham dance is characterized by elaborate costumes, masks, and intricate choreography that depict various deities, animals, and mythological figures. The dance is believed to have spiritual significance, as it is performed to ward off evil spirits, bring blessings, and promote peace and harmony. During the festival, devotees and tourists gather to witness the mesmerizing performances, which are accompanied by traditional music played on drums and cymbals. The Chham Dance Festival is an important cultural event that showcases the rich heritage of Sikkim and provides a unique insight into the spiritual practices of Tibetan Buddhism."
+      }
+    ]
+    },{
+    "id":15,
+    "name":"Chorten Stupa",
+    "area":"Gangtok",
+    "view":"https://www.google.com/maps/embed?pb=!4v1757864859432!6m8!1m7!1sCAoSFkNJSE0wb2dLRUlDQWdJQ0V2LXJFYWc.!2m2!1d27.31568276523647!2d88.60481141338492!3f178.43724310450855!4f16.09897925249932!5f0.4000000000000002",
+    "description":"The Chorten Stupa, also known as the Do-Drul Chorten, is a prominent Buddhist monument located in Gangtok, the capital of Sikkim, India. It was built in 1945 by Trulshik Rinpoche, a revered Buddhist lama, to honor the memory of the 16th Karmapa, Rangjung Rigpe Dorje. The stupa is an important religious site for Buddhists and serves as a place for meditation and prayer. The structure is adorned with intricate carvings and paintings that depict various Buddhist deities and symbols. The Chorten Stupa is surrounded by beautiful gardens and offers panoramic views of the surrounding hills and valleys. It is a popular destination for both devotees and tourists who come to experience its spiritual ambiance and cultural significance.",
+    "image":"/images/Chorten_Stupa.jpg",
+    "shortdescription":"The Chorten Stupa, also known as the Do-Drul Chorten, is a prominent Buddhist monument located in Gangtok, the capital of Sikkim, India. It was built in 1945 by Trulshik Rinpoche, a revered Buddhist lama, to honor the memory of the 16th Karmapa, Rangjung Rigpe Dorje.",
+    "events":[
+      {
+        "name":"Chaam Dance Festival",
+        "month":"December/January",
+        "image":"",
+        "description":"The Chaam Dance Festival is a vibrant and colorful event celebrated in various monasteries across Sikkim, including Pemayangtse Monastery. The festival usually takes place in December or January and is dedicated to the traditional Cham dance, a sacred ritual dance performed by Buddhist monks. The Cham dance is characterized by elaborate costumes, masks, and intricate choreography that depict various deities, animals, and mythological figures. The dance is believed to have spiritual significance, as it is performed to ward off evil spirits, bring blessings, and promote peace and harmony. During the festival, devotees and tourists gather to witness the mesmerizing performances, which are accompanied by traditional music played on drums and cymbals. The Chaam Dance Festival is an important cultural event that showcases the rich heritage of Sikkim and provides a unique insight into the spiritual practices of Tibetan Buddhism."
+      },{
+        "name":"Losar Festival",
+        "month":"February/March",
+        "image":"",
+        "description":"Losar is the Tibetan New Year festival celebrated by the Buddhist communities in Sikkim, India. It usually falls in February or March, depending on the lunar calendar. The festival marks the beginning of a new year and is a time for spiritual renewal, family gatherings, and cultural festivities. During Losar, people clean their homes, decorate them with colorful prayer flags, and prepare traditional foods. The celebrations include various religious rituals, prayers, and offerings at monasteries, including Pemayangtse Monastery. Monks perform sacred dances and rituals to invoke blessings for the coming year. The festival also features cultural performances, music, and dance by local communities. Losar is a joyous occasion that brings together families and communities to celebrate their heritage and seek blessings for prosperity and happiness in the new year."
+      },{
+        "name":"Chham Dance Festival",
+        "month":"October/November",
+        "image":"",
+        "description":"The Chham Dance Festival is a vibrant and colorful event celebrated in various monasteries across Sikkim, including Rumtek Monastery. The festival usually takes place in October or November and is dedicated to the traditional Cham dance, a sacred ritual dance performed by Buddhist monks. The Cham dance is characterized by elaborate costumes, masks, and intricate choreography that depict various deities, animals, and mythological figures. The dance is believed to have spiritual significance, as it is performed to ward off evil spirits, bring blessings, and promote peace and harmony. During the festival, devotees and tourists gather to witness the mesmerizing performances, which are accompanied by traditional music played on drums and cymbals. The Chham Dance Festival is an important cultural event that showcases the rich heritage of Sikkim and provides a unique insight into the spiritual practices of Tibetan Buddhism."
+      }
+    ]
+  }
+]

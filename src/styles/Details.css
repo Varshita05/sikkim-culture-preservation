@@ -1,0 +1,32 @@
+div section img{
+    height: 800px;
+    width: 500px;
+    border-radius: 50px;
+}
+section{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    padding: 50px;
+    gap: 100px;
+}
+.monastery-info{
+    max-width: 500px;
+    padding: 30px;
+    border-radius: 50px;
+    color: #000;
+    height: auto;
+    background-color: rgba(255, 255, 255, 0.5);
+}
+.monastery-info:hover, section img:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+.monastery-info h1{
+    margin-bottom: 0px;
+    margin-top: -10px;
+}
+.details{
+    background-image: url(\images\Sikkim.jpg);
+}
